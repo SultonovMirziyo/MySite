@@ -1,103 +1,60 @@
-
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DO‘STLIK | Telefonlar do‘koni</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="style2.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DO'STLIK — Texnika do'koni</title>
+  <link rel="stylesheet" href="style1.css">
 </head>
 <body>
-
-<header class="header">
-    <a href="index.html" class="logo">DO‘STLIK<span>.</span></a>
-
-    <nav class="navbar">
-        <a href="index.html">Bosh sahifa</a>
-        <a href="index2.html">Telefonlar</a>
-        <a href="#about">Biz haqimizda</a>
-        <a href="#contact">Aloqa</a>
-    </nav>
-
-    <a href="index3.html" class="cart">
-        🛒 Savat <span id="cart-count">0</span>
+  <header class="header">
+    <a class="logo" href="index1.html">
+      <span class="logo-d">D</span>O'STLIK
     </a>
-</header>
 
-<section class="hero">
-    <div class="hero-content">
-        <p class="subtitle">DO‘STLIK ONLINE STORE</p>
-        <h1>ENG ZAMONAVIY<br>
-            <span>TELEFONLAR</span>
-        </h1>
-        <p>
-            Siz izlagan smartfonlar, qulay narxlar
-            va ishonchli xizmat bir joyda!
-        </p>
-
-        <a href="index2.html" class="main-btn">
-            Xarid qilish →
-        </a>
+    <div class="search">
+      <input id="searchInput" type="search" placeholder="Telefon yoki noutbuk qidirish...">
+      <button onclick="searchProducts()">Qidirish</button>
     </div>
 
-    <div class="hero-image">
-        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800"
-             alt="Smartfon">
-    </div>
-</section>
+    <a class="cart-link" href="index2.html">
+      🛒 Savat <span id="cartCount">0</span>
+    </a>
+  </header>
 
-<section class="features">
-    <div class="feature">
-        <span>📱</span>
-        <h3>Original telefonlar</h3>
-        <p>Sifatli smartfonlar tanlovi</p>
+  <section class="hero">
+    <div class="hero-text">
+      <span class="tag">DO'STLIK TECH STORE</span>
+      <h1>Texnologiya<br><span>DO'STLIK bilan!</span></h1>
+      <p>Smartfonlar, noutbuklar va zamonaviy texnikalar.</p>
+      <a href="#products" class="hero-btn">Mahsulotlarni ko'rish →</a>
     </div>
+    <div class="hero-device">📱</div>
+  </section>
 
-    <div class="feature">
-        <span>🚚</span>
-        <h3>Yetkazib berish</h3>
-        <p>Qulay buyurtma xizmati</p>
-    </div>
-
-    <div class="feature">
-        <span>💳</span>
-        <h3>Qulay narxlar</h3>
-        <p>Turli narxdagi mahsulotlar</p>
-    </div>
-</section>
-
-<section class="products-section">
-    <div class="section-title">
-        <p>YANGILIKLAR</p>
-        <h2>Mashhur telefonlar</h2>
+  <main class="container" id="products">
+    <div class="section-heading">
+      <div>
+        <h2>Bizning mahsulotlar</h2>
+        <p>O'zingizga mos texnikani tanlang</p>
+      </div>
+      <select id="category" onchange="filterProducts()">
+        <option value="all">Barchasi</option>
+        <option value="iphone">iPhone</option>
+        <option value="android">Android</option>
+        <option value="laptop">Noutbuk</option>
+      </select>
     </div>
 
-    <div id="featured-products" class="products-grid"></div>
+    <div class="product-grid" id="productGrid"></div>
+  </main>
 
-    <div class="center">
-        <a href="index2.html" class="main-btn">
-            Barcha telefonlar →
-        </a>
-    </div>
-</section>
+  <footer>
+    <h2>DO'STLIK</h2>
+    <p>© 2026 DO'STLIK Tech Store</p>
+    <p>Buyurtmalar bo'yicha: +998 93 340 20 80</p>
+  </footer>
 
-<section class="about" id="about">
-    <h2>DO‘STLIK haqida</h2>
-    <p>
-        DO‘STLIK — zamonaviy smartfonlarni tanlash
-        va buyurtma qilish uchun qulay internet-do‘kon.
-        Biz sizga qulay xarid tajribasini taqdim etamiz.
-    </p>
-</section>
-
-<footer id="contact">
-    <h2>DO‘STLIK<span>.</span></h2>
-    <p>Telefon: <a href="tel:+998933402080">93 340 20 80</a></p>
-    <p>Siz bilan 24 soat ichida bog‘lanamiz!</p>
-    <p class="copyright">© 2026 DO‘STLIK. Barcha huquqlar himoyalangan.</p>
-</footer>
-
-<script src="app.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
